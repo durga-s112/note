@@ -1,0 +1,10 @@
+to create database 
+
+   query  >> create database databasename;
+
+use database;
+
+create table tablename(field1 datatype,field2 datatype...);
+
+insert into tablename(field1,field2,....)values(bcbv,jh,n......),
+                                               (dvhk...........);

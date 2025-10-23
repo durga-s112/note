@@ -1,0 +1,6 @@
+| Aspect      | Array                                                                     | Python List                                       |
+| ----------- | ------------------------------------------------------------------------- | ------------------------------------------------- |
+| Data type   | All elements have the **same** type (e.g., all integers or all floats)    | Can hold mixed data types (int, str, etc.)        |
+| Memory      | Stored in **contiguous** memory locations                                 | Stored as pointers to objects scattered in memory |
+| Performance | Faster for numerical operations because of fixed type and memory layout   | Slower for numeric-heavy tasks                    |
+| Usage       | Used heavily in numerical computing and scientific libraries (like NumPy) | Used for general-purpose programming              |

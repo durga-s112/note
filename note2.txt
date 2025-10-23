@@ -1,0 +1,102 @@
+####data-->collection of information
+
+####bigdata
+--------
+
+     what is bigdata?
+         large amount of data
+         high volume
+         "    velocity
+         " variety of information
+####volume
+--------
+ amount of data
+
+types
+   kb--> kilo byte
+   mb-->mega byte
+   gb-->giga byte
+   tb-->tera byte
+   pb-->peta byte
+   eb-->exa byte
+   zb-->zeta byte
+   yb-- >yeta byte
+
+####velocity
+--------
+  speed of data
+
+###variety
+--------
+   diff types
+     audio,video,image,pdf,documents,text
+
+###oru cmpnyil oru data vannal entha chyunnath 
+>>data
+-----------
+  
+1.store cheyyuka
+2.analysis or processing
+
+what is analysis?
+    store cheytha datayil ninn namak avashyamulla insight kand pidikuka
+    what is insight?
+          thannirikunna datayil ninn enthengilum kand pidikan
+
+###database
+-----------
+store cheyyanum analysis cheyyanum 
+
+databases
+   mongodb ,mysql, cassandra, oracle, hbase
+
+#### bigdata
+-----------
+ how to handle big data
+          using two technologies
+            1. bigdata analysis
+             2. datascience
+
+######## bigdata analysis
+---------------------------           
+            1.bigdata storage
+            2.bigdata analysis
+bigdata tool
+    bigdata store cheyanum analysis cheyyanum use cheyyunna tool
+ 1.hadoop
+ 2.spark
+########## datascience
+-----------------------
+         analys ceytha resultinte base cheyth ulla future study/prediction
+
+
+join 
+=============
+
+inner join >>>>> return matching row between two table
+
+left join >>>>>> return all rows from left table and matching from  right and if no match return null
+
+right join >>>>> return all rows from right table and matching row from  table  if no match return null
+
+
+alter
+============
+
+alter table tablename add feildname datatype();
+
+>>> add a new column
+
+alter table tablename drop feildname;
+
+>>> remove a column
+
+alter table tablename rename column oldfeildname to newfeildname;
+
+>>> rename a feild
+         
+        
+
+
+
+
